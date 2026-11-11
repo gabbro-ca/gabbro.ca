@@ -1,0 +1,45 @@
+---
+title: "Cite"
+description: "How to cite gabbro in a paper."
+---
+
+If gabbro helped your work, please cite it. A citation is how a
+research software project shows that it is used, and how its
+maintainers keep the time to work on it.
+
+## The software
+
+Cite the version you used. The repository's
+[CITATION.cff]({{< var repo >}}/blob/main/CITATION.cff) carries the
+metadata, and GitHub's **Cite this repository** button turns it into
+APA or BibTeX.
+
+```bibtex
+@software{gabbro,
+  author  = {Girard, Aaron},
+  title   = {gabbro},
+  version = "{{< var version >}}",
+  url     = {https://github.com/gabbro-ca/gabbro},
+  license = {Apache-2.0},
+  year    = {2026}
+}
+```
+
+Every release is archived on [Zenodo](https://zenodo.org) with a DOI of
+its own. The DOI is added here and to the entry above once Zenodo
+mints it for the first release.
+
+## The paper
+
+A software paper describing gabbro is in preparation for
+[Seismica](https://seismica.library.mcgill.ca). It will be the
+preferred citation once published, and this page will carry it.
+
+## Reproducing a result
+
+A citation says which software; `gb repro` says which result. Every
+gabbro output carries a provenance sidecar naming the tools, their
+versions and their parameters. Publishing the flow with the paper, and
+the version above, lets a reader rerun it and check it.
+[Tutorial 5]({{< var docs >}}/tutorials/05-reproducible-result/) shows
+how.

@@ -1,0 +1,54 @@
+---
+title: "gabbro 1.0.0"
+description: "The first public release: the tools, the flow engine, the passive-seismic chain, and the manual."
+date: 2026-11-30
+categories: [release]
+draft: true
+---
+
+<!-- release day: set the date above to the tag's date, delete the
+draft line, and fill the DOI below. -->
+
+gabbro 1.0.0 is out. It is the first public release of the core, and
+the repositories of the family are public from today.
+
+## What is in it
+
+- **68 command-line tools** that read and write RSF files and chain in
+  shell pipes, each with a manual whose examples are run on every
+  change.
+- **A Python flow engine** that runs the same tools as a graph,
+  rebuilds only what changed, and says why with `gb why`.
+- **Local and SLURM executors**: the same flow on a laptop or a
+  cluster, without a change.
+- **Provenance**: a sidecar on every output, `gb lineage` and
+  `gb repro`.
+- **The passive-seismic chain**: QC, dispersion imaging and picking,
+  beam steering and straight-ray tomography, with the GPU correlator,
+  H/V, ellipticity and array beams in gabbro-passive.
+- **Formats**: RSF compatible with Madagascar, SEG-Y and SU both ways,
+  and a chunked Zarr store.
+
+## Get it
+
+```sh
+git clone https://github.com/gabbro-ca/gabbro.git
+cd gabbro && make
+python3 -m pip install "gabbro[plot]"
+```
+
+[Install](../../../install.qmd) has every route, and the
+[manual](https://docs.gabbro.ca/stable/) starts with
+[Getting started](https://docs.gabbro.ca/stable/getting-started/).
+
+## What the version promises
+
+From 1.0.0 on, the version number follows
+[the versioning policy](https://docs.gabbro.ca/stable/versioning/): a
+change that breaks something written against a release waits for the
+next major version.
+
+## Cite it
+
+The release is archived on Zenodo, DOI: (on release day).
+[Cite](../../../cite.qmd) has the BibTeX.

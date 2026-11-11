@@ -1,0 +1,62 @@
+---
+title: "About"
+description: "What gabbro is, why it exists, and how it relates to Madagascar, Seismic Unix, ObsPy and DASCore."
+---
+
+## What it is
+
+gabbro is a framework for processing large multidimensional arrays,
+seismic data first, and in particular large continuous data sets:
+ambient noise, passive arrays, nodal and fiber deployments. Small
+command-line tools read and write RSF files and chain in shell pipes;
+a Python flow engine runs the same tools as a graph, on a laptop or a
+SLURM cluster, rebuilds only what changed, and records how every
+output was made.
+
+## Why it exists
+
+Reproducible processing was proven by Madagascar: a processing history
+that can be rerun, checked and shared. gabbro keeps that idea and its
+file format, and changes three things:
+
+- **The licence.** gabbro is Apache-2.0, with no dependency that would
+  put it under a copyleft licence, so it can be built into any project,
+  academic or commercial.
+- **The flows.** A flow is plain Python, not SCons, and whether an
+  output is rebuilt is decided by the content of everything it was
+  made from, not by file times.
+- **The scale.** The same flow runs on a laptop or a SLURM cluster
+  without a change, and the data stay on scratch where a cluster wants
+  them.
+
+## A clean room
+
+gabbro shares no code with Madagascar. It is an independent
+implementation, written from published papers and from the RSF format
+as observed on real files. Its contributors work under written
+clean-room rules
+([CLEANROOM.md]({{< var repo >}}/blob/main/CLEANROOM.md)), and every
+source file records where it came from.
+
+## How it fits with other tools
+
+| | how gabbro relates |
+|---|---|
+| [Madagascar](https://ahay.org) | Same RSF files, read and written unchanged, so data move both ways. No shared code. [Coming from Madagascar]({{< var docs >}}/migrating/from-madagascar/) maps an SConstruct onto a `flow.py`. |
+| [Seismic Unix](https://wiki.seismic-unix.org) | SU and SEG-Y files convert to RSF and back, in both byte orders, with every header kept. |
+| [ObsPy](https://obspy.org) | Complementary. ObsPy is the place to fetch and handle waveforms from data centres; gabbro is for processing large arrays once they are on disk. |
+| [DASCore](https://dascore.org) | DASCore reads and writes gabbro's RSF, time and coordinate keys included, from the published specification. Neither package imports the other. |
+
+## People
+
+gabbro is maintained by Aaron Girard and Jeffrey Shragge at the
+[Center for Wave Phenomena](https://cwp.mines.edu), Colorado School of
+Mines. [Community](community.qmd) has how decisions are made and how to
+take part.
+
+## Licence
+
+Code: [Apache-2.0]({{< var repo >}}/blob/main/LICENSE). Documentation:
+[CC-BY-4.0]({{< var repo >}}/blob/main/LICENSE-docs). The repositories
+follow the [REUSE](https://reuse.software) specification, so every
+file states its own licence.

@@ -1,0 +1,75 @@
+---
+title: "Community"
+description: "Getting help, reporting a bug or a vulnerability, and contributing to gabbro."
+aliases:
+  - contribute.html
+---
+
+gabbro is developed in the open at
+[github.com/gabbro-ca]({{< var org >}}). Everyone is welcome: a
+question, a bug report, a new tool, a fix to a sentence in the manual.
+
+## Get help
+
+Ask on the [issue tracker]({{< var repo >}}/issues). Search it first;
+someone may have asked already. For a sibling package, use that
+repository's issues.
+
+## Report a bug
+
+Open an [issue]({{< var repo >}}/issues/new/choose) with the bug-report
+template: what you ran, what you expected, what happened, and the
+version (`gb --version`). A small file or flow that shows the problem
+is worth more than any description.
+
+## Report a vulnerability
+
+Report it privately, through GitHub's private vulnerability reporting:
+the repository's **Security** tab, then **Report a vulnerability**.
+Please do not open a public issue for it. The maintainers acknowledge
+a report within 7 days. The [security policy]({{< var repo >}}/security/policy)
+says what counts.
+
+## Contribute
+
+Contributions come as pull requests on GitHub.
+[CONTRIBUTING.md]({{< var repo >}}/blob/main/CONTRIBUTING.md) is the
+full guide; the short version:
+
+- **Sign off every commit** (`git commit -s`), the Developer
+  Certificate of Origin. There is no Contributor License Agreement.
+- **Read [CLEANROOM.md]({{< var repo >}}/blob/main/CLEANROOM.md)** before
+  you write code. It is short and it is binding: gabbro is a clean-room
+  implementation, so code written from Madagascar source cannot come in.
+- **Adding a tool** is [Tutorial 4]({{< var docs >}}/tutorials/04-first-tool/),
+  start to finish.
+- A question or a half-finished idea is welcome too: open it as a
+  draft pull request and say so.
+
+Code is Apache-2.0 and documentation CC-BY-4.0, and contributions come
+in under the same licences.
+
+## Governance
+
+gabbro is run by its maintainers:
+
+- Aaron Girard ([aaronjgirard](https://github.com/aaronjgirard))
+- Jeffrey Shragge, Colorado School of Mines ([jshragge](https://github.com/jshragge))
+
+A maintainer merges a pull request once its checks are green and every
+commit is signed off. Decisions about what the project is (the
+licences, a file format, the public interface) are recorded as
+architecture decision records in the repository.
+[GOVERNANCE.md]({{< var repo >}}/blob/main/GOVERNANCE.md) has the
+details, including how the model changes as the community grows.
+
+## The name and the artwork
+
+Use the name to refer to the project, in papers, talks and teaching,
+without asking. A modified version you distribute needs a name of its
+own. [TRADEMARK.md]({{< var repo >}}/blob/main/TRADEMARK.md) has the
+details.
+
+## Contact
+
+[info@gabbro.ca](mailto:info@gabbro.ca)

@@ -1,0 +1,68 @@
+---
+title: "Packages"
+description: "The gabbro family: the core and its sibling packages."
+---
+
+gabbro is a family of repositories under
+[github.com/gabbro-ca]({{< var org >}}). The core holds the file
+formats, the tools, the flow engine and the passive-seismic chain;
+each sibling builds on the core at a pinned version and adds what the
+core should not carry.
+
+## gabbro {#gabbro}
+
+**The core. Released, version {{< var version >}}.**
+[Repository]({{< var repo >}}) · [Manual]({{< var docs >}}/) ·
+[PyPI]({{< var pypi >}})
+
+The RSF, SEG-Y and SU readers and writers in C and in Python, 68
+command-line tools, the Python flow engine with its local and SLURM
+executors, provenance and `gb repro`, plotting, and the CPU
+passive-seismic chain: QC, dispersion imaging and picking, beam
+steering, and straight-ray tomography.
+
+## gabbro-passive {#gabbro-passive}
+
+**The GPU tools of the passive-seismic suite. Built from source.**
+[Repository](https://github.com/gabbro-ca/gabbro-passive)
+
+Four tools, each with a CPU backend as the reference for its GPU one:
+
+- `xcorr`, the ambient-noise correlator, stacked over windows, with
+  rotation, per-window normalization and a lag axis (CPU and multi-GPU
+  CUDA);
+- `hvsr`, the multitaper H/V spectral ratio per receiver (CPU and
+  CUDA);
+- `ellipticity`, Rayleigh-wave H/V from the correlator's rotated
+  blocks (CPU);
+- `arraybeam`, plane-wave and point-source beams, Bartlett and Capon,
+  over the whole array or subarrays (CPU and CUDA).
+
+A CPU/GPU agreement gate runs on every change wherever a card exists.
+
+## gabbro-inversion {#gabbro-inversion}
+
+**Inversion of the passive suite's products. In design.**
+[Repository](https://github.com/gabbro-ca/gabbro-inversion)
+
+Bayesian and deterministic inversion of dispersion and H/V
+measurements. The first planned tool is **TDBayes**, a
+trans-dimensional Bayesian inversion of surface-wave dispersion and
+H/V.
+
+## gabbro-wave and gabbro-image {#wave-image}
+
+**Wave modelling and imaging. Started, nothing built yet.**
+[gabbro-wave](https://github.com/gabbro-ca/gabbro-wave) ·
+[gabbro-image](https://github.com/gabbro-ca/gabbro-image)
+
+Finite-difference wave modelling, acoustic and then elastic, on CPU
+and GPU; reverse-time migration on top of it.
+
+## A note on PyPI
+
+Only `gabbro` is a released package on PyPI. The names `gabbro-plot`,
+`gabbro-passive`, `gabbro-inversion`, `gabbro-wave`, `gabbro-image`,
+`gabbro-fwi` and `tdbayes` are held there at version 0.0.0 so that
+nobody else can take them; they install nothing useful. Install the siblings from their repositories until each has a
+release of its own.

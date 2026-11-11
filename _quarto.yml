@@ -9,33 +9,39 @@ website:
   site-url: https://gabbro.ca
   repo-url: https://github.com/aaronjgirard/gabbro
   repo-actions: [edit, issue]
-  description: "Open source seismic processing."
+  description: "Open source processing for large seismic datasets."
   favicon: logo.png
+  open-graph: true
+  search:
+    location: navbar
+    type: overlay
   navbar:
     logo: logo.png
     logo-alt: "gabbro maple leaf logo"
     left:
       - href: index.qmd
         text: Home
+      - href: install.qmd
+        text: Install
       - href: docs/index.qmd
         text: Docs
-      - text: Blog
-        menu:
-          - href: blog/index.qmd
-            text: All posts
-          - href: blog/posts/2026-09-09-preliminary-build/index.qmd
-            text: Preliminary build in progress
-      - href: contribute.qmd
-        text: Contribute
-      - href: blog/posts/2026-09-09-preliminary-build/index.qmd
-        text: Status
+      - href: packages.qmd
+        text: Packages
+      - href: community.qmd
+        text: Community
+      - href: cite.qmd
+        text: Cite
+      - href: blog/index.qmd
+        text: News
+      - href: about.qmd
+        text: About
     right:
       - icon: github
         href: https://github.com/gabbro-ca
         aria-label: GitHub
   page-footer:
-    left: "Apache-2.0"
-    center: "[security@gabbro.ca](mailto:security@gabbro.ca)"
+    left: "Code [Apache-2.0](https://github.com/gabbro-ca/gabbro/blob/main/LICENSE), docs [CC-BY-4.0](https://github.com/gabbro-ca/gabbro/blob/main/LICENSE-docs)"
+    center: "[GitHub](https://github.com/gabbro-ca) · [Security](https://github.com/gabbro-ca/gabbro/security/policy) · [info@gabbro.ca](mailto:info@gabbro.ca)"
     right: "Built with [Quarto](https://quarto.org)"
 
 format:

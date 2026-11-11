@@ -1,5 +1,95 @@
 ---
 title: "Documentation"
+description: "The gabbro manual: getting started, tutorials, the user guide, every tool, the APIs and the file formats."
 ---
 
-Coming soon.
+The manual lives at [docs.gabbro.ca]({{< var docs >}}/), one version per
+release. Every command it shows is run and its output checked on each
+change, so what it prints is what you will see.
+
+## Start here
+
+::: {.grid .gb-cards}
+
+::: {.g-col-12 .g-col-md-6 .gb-card}
+### [Install](../install.qmd)
+The tools from source, the Python package from PyPI, and the release
+downloads.
+:::
+
+::: {.g-col-12 .g-col-md-6 .gb-card}
+### [Getting started]({{< var docs >}}/getting-started/)
+A built checkout, the environment, a first pipeline, and where the
+binaries go.
+:::
+
+:::
+
+## Tutorials
+
+Five tutorials, meant to be followed in order, each a sequence of
+commands to run and outputs to expect.
+[All tutorials]({{< var docs >}}/tutorials/)
+
+| tutorial | what we do | time |
+|---|---|---|
+| [1. Read an RSF file in Python and plot it]({{< var docs >}}/tutorials/01-read-and-plot/) | make a shot gather with the tools, read it with `gabbro.io.rsf`, index it, plot it | 10 min |
+| [2. Run your first flow]({{< var docs >}}/tutorials/02-first-flow/) | write `flow.py`, then `gb plan`, `gb run`, a changed parameter and `gb why` | 15 min |
+| [3. The same flow on SLURM]({{< var docs >}}/tutorials/03-same-flow-on-slurm/) | the flow unchanged under `--executor slurm`, an array with a throttle, a resume | 20 min |
+| [4. Write your first tool]({{< var docs >}}/tutorials/04-first-tool/) | `tool.toml`, the C source, codegen, the build, the examples, a NumPy reference | 30 min |
+| [5. Make a result reproducible]({{< var docs >}}/tutorials/05-reproducible-result/) | read a sidecar, walk a file's ancestry with `gb lineage`, prove it with `gb repro` | 20 min |
+
+## User guide
+
+How gabbro thinks, one idea per page. [The guide]({{< var docs >}}/guide/)
+
+- [The data model]({{< var docs >}}/guide/data-model/): the header and the binary, element types, packed and split layouts, history lines, the provenance sidecar.
+- [Axis ordering]({{< var docs >}}/guide/axis-ordering/): axis 1 fastest, seen from the header, from C and from NumPy.
+- [The rebuild model and `gb why`]({{< var docs >}}/guide/rebuild-model/): when a task runs, and what `gb why` says for each kind of change.
+- [Resources and executors]({{< var docs >}}/guide/resources-and-executors/): the local budget, SLURM submit-and-exit and arrays, `gb status`, `gb cancel`.
+- [Provenance and `gb repro`]({{< var docs >}}/guide/provenance/): what the sidecar records, `gb lineage`, and what `gb repro` can and cannot prove.
+
+## Reference
+
+::: {.grid .gb-cards}
+
+::: {.g-col-12 .g-col-md-6 .gb-card}
+### [Tool reference]({{< var docs >}}/tools/)
+All 68 tools, searchable, each with its parameters and examples.
+:::
+
+::: {.g-col-12 .g-col-md-6 .gb-card}
+### [Examples gallery]({{< var docs >}}/examples/)
+Reproducible flows on synthetic data of known answer, with their
+figures.
+:::
+
+::: {.g-col-12 .g-col-md-6 .gb-card}
+### [Python API]({{< var docs >}}/api/python/)
+`gabbro.io`, `gabbro.flow` and `gabbro.plot`.
+:::
+
+::: {.g-col-12 .g-col-md-6 .gb-card}
+### [C API]({{< var docs >}}/api/c/)
+`libgb`, for a tool or a program of your own.
+:::
+
+:::
+
+## File formats
+
+- [RSF v1]({{< var docs >}}/specs/rsf-v1/): the header and binary format, as gabbro reads and writes it.
+- [SEG-Y]({{< var docs >}}/specs/segy-v1/): the header convention for conversion both ways.
+- [ChunkStore v1]({{< var docs >}}/specs/chunkstore-v1/): the hypercube on Zarr v3.
+- [The tool schema]({{< var docs >}}/specs/gabbro-tool-1/) and [the provenance sidecar]({{< var docs >}}/specs/gabbro-prov-1/).
+
+## Coming from Madagascar
+
+- [Coming from Madagascar]({{< var docs >}}/migrating/from-madagascar/): an SConstruct as a `flow.py`, side by side.
+- [Where the tools differ]({{< var docs >}}/m8r-differences/): each tool against its Madagascar counterpart.
+
+## Contributing
+
+- [Contributing]({{< var docs >}}/contributing/): the sign-off, the PR checklist, adding a tool.
+- [The clean room]({{< var docs >}}/clean-room/): the rules that keep the code permissively licensed.
+- [Versioning]({{< var docs >}}/versioning/): what a version number promises.

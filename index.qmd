@@ -1,27 +1,139 @@
 ---
-pagetitle: "gabbro - open source seismic processing"
+pagetitle: "gabbro - open source processing for large seismic datasets"
 toc: false
 anchor-sections: false
 ---
 
 ::: {.hero}
-![](hero.svg)
+![](hero.svg){fig-alt="A synthetic seismic gather: six dipping reflectors plotted variable-area."}
 
 # gabbro
 
 ::: {.tagline}
 Unlocking the signals in large seismic datasets.
 :::
+
+::: {.gb-buttons}
+[Install](install.qmd){.btn .btn-dark}
+[Get started]({{< var docs >}}/getting-started/){.btn .btn-outline-dark}
+[GitHub]({{< var repo >}}){.btn .btn-outline-dark}
 :::
 
-gabbro is for researchers in seismology focused on large continuous data
-sets. It focusses on SEGY and RSF files, and is a complementary tool to
-[su](https://wiki.seismic-unix.org), [obspy](https://obspy.org), and
+[Version {{< var version >}}. Apache-2.0. Linux and macOS.]{.release-line}
+:::
+
+gabbro is for researchers in seismology who work with large continuous
+data sets. It processes large multidimensional arrays, seismic data
+first. Small command-line tools read and write RSF files and chain in
+shell pipes. A Python flow engine runs the same tools as a graph, on a
+laptop or a SLURM cluster, rebuilds only what changed, and records how
+every output was made. It is a complementary tool to
+[su](https://wiki.seismic-unix.org), [ObsPy](https://obspy.org) and
 [Madagascar](https://ahay.org).
 
-Interested parties can find the project on GitHub at
-[github.com/gabbro-ca](https://github.com/gabbro-ca).
+## What it does
 
-[The section at the top of this page is a synthetic gather: six dipping
-reflectors convolved with a 26 Hz Ricker wavelet, plotted variable-area. The
-script that made it lives in [`assets/make_hero.py`](https://github.com/gabbro-ca/gabbro).]{.text-muted}
+::: {.grid .gb-cards}
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .gb-card}
+### Tools that pipe
+68 command-line tools, each a small filter on RSF files. They chain in
+shell pipes, and each has a manual with examples that are run and
+checked on every change.
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .gb-card}
+### Flows in plain Python
+A `flow.py` describes the processing as a graph. Whether an output is
+rebuilt is decided by the content of everything it was made from, not
+by file times, and `gb why` says what caused a rebuild.
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .gb-card}
+### Laptop to cluster
+The same flow runs locally or on SLURM without a change: job arrays
+with a throttle, dependencies wired for you, and a resume that picks
+up where a run stopped.
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .gb-card}
+### Provenance you can check
+Every output carries a sidecar that says how it was made. `gb lineage`
+walks a file's ancestry, and `gb repro` reruns a result and holds it to
+its record.
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .gb-card}
+### Passive seismic
+The ambient-noise chain is built in: QC, dispersion imaging and
+picking, beam steering and tomography. The GPU correlator, H/V and
+array beams live in [gabbro-passive](packages.qmd).
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .gb-card}
+### Your files carry over
+RSF files from Madagascar read and write unchanged. SEG-Y and SU
+convert in both byte orders with every header kept, and a chunked
+Zarr store holds cubes too large for one file.
+:::
+
+:::
+
+## Show me code
+
+A pipeline, checkable by hand:
+
+```sh
+gbspike n1=1000 n2=100 k1=500 mag=2 | gbwindow f1=300 n1=400 j2=2 | \
+    gbsmooth rect1=3 | gbattr
+```
+
+The same pipeline as a flow, in a `flow.py`:
+
+```python
+def build(f):
+    wind = f.run('wind.rsf',
+                 pipeline=[('spike',  dict(n1=1000, n2=100, k1=500, mag=2)),
+                           ('window', dict(f1=300, n1=400, j2=2))])
+    f.run('sm.rsf', inputs=[wind], pipeline=[('smooth', dict(rect1=3))])
+```
+
+```sh
+gb plan --tree     # what would run, and why
+gb run             # bring every output up to date
+gb why sm.rsf      # the causal chain when something rebuilds
+```
+
+## Install
+
+The tools build from source with a C99 compiler and `make`, nothing
+else:
+
+```sh
+git clone {{< var repo >}}.git
+cd gabbro && make
+export PATH="$PWD/build-make:$PATH"
+```
+
+The Python package alone, to read, write and plot RSF data:
+
+```sh
+python3 -m pip install "gabbro[plot]"
+```
+
+[Install](install.qmd) has every route, the requirements, and the
+release downloads.
+
+## Why it is not Madagascar
+
+It reads and writes the same RSF files, so existing data carry over,
+but it shares no code with Madagascar. It is an independent
+implementation, written from published papers and from the file format
+as observed on real files, under the Apache 2.0 licence and with no
+dependency that would put it under a copyleft one.
+[About](about.qmd) says more.
+
+[The image at the top of this page is a synthetic gather: six dipping
+reflectors convolved with a 26 Hz Ricker wavelet, plotted variable-area.
+The script that made it is
+[`make_hero.py`](https://github.com/aaronjgirard/gabbro/blob/main/make_hero.py).]{.text-muted}

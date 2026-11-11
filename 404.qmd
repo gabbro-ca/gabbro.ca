@@ -1,0 +1,8 @@
+---
+title: "Page not found"
+toc: false
+---
+
+The page you asked for is not here. Try the [home page](/index.html),
+the [documentation](/docs/index.html), or the search at the top of this
+page.

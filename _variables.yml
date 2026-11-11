@@ -1,0 +1,8 @@
+# the one place the site states a version or an address. release day
+# changes `version`; moving the manual changes `docs`.
+version:  "1.0.0"
+docs:     "https://docs.gabbro.ca/stable"
+docs_dev: "https://docs.gabbro.ca/latest"
+repo:     "https://github.com/gabbro-ca/gabbro"
+org:      "https://github.com/gabbro-ca"
+pypi:     "https://pypi.org/project/gabbro/"

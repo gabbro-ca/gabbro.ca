@@ -1,0 +1,120 @@
+---
+title: "Install"
+description: "Every way to get gabbro: from source, from PyPI, and the release downloads."
+---
+
+gabbro comes in two parts. The **tools** (`gb` and the 68 `gb*`
+programs) are C and build from source. The **Python package**
+(`gabbro`: the RSF, SEG-Y and SU readers and writers, the flow engine,
+and plotting) installs with `pip`. Most users want both; a notebook
+user who only reads and plots data needs only the package.
+
+## What it needs
+
+| for | needs |
+|---|---|
+| the tools and `gb` | a C99 compiler and `make` |
+| flows and the Python package | Python 3.10 or newer, and NumPy |
+| figures | matplotlib (the `plot` extra) |
+| the chunked store | Python 3.11 or newer, and zarr 3 (the `zarr` extra) |
+| the GPU backends of [gabbro-passive](packages.qmd) | the CUDA toolkit, and g++ beside nvcc |
+
+Every change is tested on Ubuntu, Rocky Linux 9, RHEL 8 and macOS.
+
+## From source: the tools and the package
+
+```sh
+git clone {{< var repo >}}.git
+cd gabbro
+make                              # everything lands in build-make/
+export PATH="$PWD/build-make:$PATH"
+gb list | head                    # the tools, one per line
+```
+
+There is one binary, `gb`; `gbwindow` and the rest are links to it.
+CMake works too (`cmake -B build && cmake --build build`).
+
+The Python package, from the same checkout, in a virtual environment
+of its own:
+
+```sh
+python3 -m venv .venv && . .venv/bin/activate
+python3 -m pip install --upgrade pip
+python3 -m pip install -e ".[plot]"
+```
+
+To install the tools for every shell:
+
+```sh
+make install PREFIX=$HOME/.local
+```
+
+This places `gb` and its links in `$PREFIX/bin`, with the Python
+package where `gb` finds it on its own, the bash completion, and the C
+headers and library for a program of your own. `PATH` is then the whole
+environment.
+
+## From PyPI: the Python package
+
+```sh
+python3 -m pip install gabbro              # numpy only
+python3 -m pip install "gabbro[plot]"      # with matplotlib
+python3 -m pip install "gabbro[zarr]"      # the chunked store, Python 3.11 or newer
+```
+
+The wheel is pure Python, one file for every platform. It carries no
+command-line tools; build those from source as above.
+
+## conda-forge
+
+The package goes to conda-forge after its first PyPI release. This
+section will carry the `conda install` command once it is live; until
+then, use `pip` inside a conda environment.
+
+## Set up once: where the binaries go
+
+gabbro keeps the large binaries apart from their headers. Set this
+once, to a directory of your own on scratch that holds nothing else:
+
+```sh
+export GB_DATAPATH=/scratch/$USER/gabbro
+# a laptop has no /scratch: export GB_DATAPATH=$HOME/gabbro-data instead
+```
+
+Work happens in your home or a project directory, never in scratch.
+[Getting started]({{< var docs >}}/getting-started/) says why, and what
+to do when a binary goes missing.
+
+## Check the install
+
+```sh
+gb --version
+make test WERROR=1        # in the checkout: the smoke suite and the C suites
+```
+
+[Tutorial 1]({{< var docs >}}/tutorials/01-read-and-plot/) is the
+next ten minutes.
+
+## Release downloads
+
+Each release on [GitHub]({{< var repo >}}/releases) carries the wheel,
+the source distribution, a software bill of materials, and their
+SHA-256 sums. [Zenodo](https://zenodo.org) archives every release
+with a DOI; [Cite](cite.qmd) has it.
+
+| | |
+|---|---|
+| latest release | {{< var version >}} |
+| release notes | [GitHub releases]({{< var repo >}}/releases) |
+| PyPI | [pypi.org/project/gabbro]({{< var pypi >}}) |
+| version policy | [Versioning]({{< var docs >}}/versioning/) |
+
+The manual is published for each release (`stable`) and for the main
+branch ([`latest`]({{< var docs_dev >}}/)).
+
+## The sibling packages
+
+[gabbro-passive](packages.qmd#gabbro-passive), the GPU tools, builds
+from its own checkout against the core at a pinned tag; its README has
+the steps. The other siblings are not yet released.
+[Packages](packages.qmd) has the family.

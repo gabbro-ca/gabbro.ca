@@ -110,3 +110,37 @@ blockquote {
 :focus-visible { outline: 2px solid $negative; outline-offset: 2px; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+// The three calls to action under the tagline.
+.gb-buttons { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0 0 1rem; }
+.gb-buttons p { display: contents; }
+.gb-buttons .btn { border-radius: 3px; font-weight: 500; padding: 0.45rem 1.1rem; }
+.release-line {
+  display: block;
+  font-family: var(--bs-font-monospace);
+  font-size: 0.8rem;
+  color: $mute;
+  margin-bottom: 2.4rem;
+}
+
+// Feature and link cards: a ruled box, no shadow, the trace colour on hover.
+.gb-cards { gap: 1rem; margin: 1.2rem 0 0.5rem; }
+.gb-card {
+  border: 1px solid $rule;
+  border-top: 3px solid $negative;
+  border-radius: 3px;
+  padding: 1rem 1.1rem 0.4rem;
+  background: #ffffff;
+}
+.gb-card:hover { border-top-color: $positive; }
+.gb-card h3 {
+  font-size: 1.05rem;
+  margin: 0 0 0.5rem;
+  border: none;
+  padding: 0;
+}
+.gb-card h3 a { text-decoration: none; }
+.gb-card p { font-size: 0.95rem; color: lighten($trace, 18%); }
+
+// Tables on the install and docs pages: ruled, compact.
+main table { font-size: 0.93rem; }
