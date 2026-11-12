@@ -14,9 +14,9 @@ user who only reads and plots data needs only the package.
 | for | needs |
 |---|---|
 | the tools and `gb` | a C99 compiler and `make` |
-| flows and the Python package | Python 3.10 or newer, and NumPy |
+| flows and the Python package | Python 3.11 or newer, and NumPy |
 | figures | matplotlib (the `plot` extra) |
-| the chunked store | Python 3.11 or newer, and zarr 3 (the `zarr` extra) |
+| the chunked store | zarr 3 (the `zarr` extra) |
 | the GPU backends of [gabbro-passive](packages.qmd) | the CUDA toolkit, and g++ beside nvcc |
 
 Every change is tested on Ubuntu, Rocky Linux 9, RHEL 8 and macOS.
@@ -59,7 +59,7 @@ environment.
 ```sh
 python3 -m pip install gabbro              # numpy only
 python3 -m pip install "gabbro[plot]"      # with matplotlib
-python3 -m pip install "gabbro[zarr]"      # the chunked store, Python 3.11 or newer
+python3 -m pip install "gabbro[zarr]"      # the chunked store
 ```
 
 The wheel is pure Python, one file for every platform. It carries no

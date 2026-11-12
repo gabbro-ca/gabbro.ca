@@ -136,4 +136,4 @@ dependency that would put it under a copyleft one.
 [The image at the top of this page is a synthetic gather: six dipping
 reflectors convolved with a 26 Hz Ricker wavelet, plotted variable-area.
 The script that made it is
-[`make_hero.py`](https://github.com/aaronjgirard/gabbro/blob/main/make_hero.py).]{.text-muted}
+[`make_hero.py`](https://github.com/gabbro-ca/gabbro.ca/blob/main/make_hero.py).]{.text-muted}
