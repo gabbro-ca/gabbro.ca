@@ -1,17 +1,17 @@
 [
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "gabbro",
+    "section": "",
+    "text": "gabbro\n\nUnlocking the signals in large seismic datasets.\n\n\n\ngabbro is for researchers in seismology focused on large continuous data sets. It focusses on SEGY and RSF files, and is a complementary tool to su, obspy, and Madagascar.\nInterested parties can find the project on GitHub at github.com/gabbro-ca.\nThe section at the top of this page is a synthetic gather: six dipping reflectors convolved with a 26 Hz Ricker wavelet, plotted variable-area. The script that made it lives in assets/make_hero.py."
+  },
+  {
     "objectID": "contribute.html",
     "href": "contribute.html",
     "title": "Contribute",
     "section": "",
     "text": "gabbro is Apache-2.0 and developed in the open at github.com/gabbro-ca.\nMail security@gabbro.ca rather than opening a public issue.\nMail info@gabbro.ca for more information."
-  },
-  {
-    "objectID": "docs/index.html",
-    "href": "docs/index.html",
-    "title": "Documentation",
-    "section": "",
-    "text": "Coming soon."
   },
   {
     "objectID": "blog/posts/2026-07-10-first-post/index.html",
@@ -32,13 +32,13 @@
     "href": "blog/index.html",
     "title": "Writing",
     "section": "",
-    "text": "Preliminary build in progress\n\n\n\nmeta\n\nstatus\n\n\n\ngabbro is working on a preliminary build. Get in touch if you would like to collaborate.\n\n\n\n\n\nSep 9, 2026\n\n\n\n\n\n\n\nFirst post\n\n\n\nmeta\n\n\n\nA template. Copy this folder to start a new one.\n\n\n\n\n\nJul 10, 2026\n\n\n\n\n\nNo matching items"
+    "text": "Preliminary build in progress\n\n\n\nmeta\n\nstatus\n\n\n\n\ngabbro is working on a preliminary build. Get in touch if you would like to collaborate.\n\n\n\n\n\n\nSep 9, 2026\n\n\n\n\n\n\n\nFirst post\n\n\n\nmeta\n\n\n\n\nA template. Copy this folder to start a new one.\n\n\n\n\n\n\nJul 10, 2026\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "gabbro",
+    "objectID": "docs/index.html",
+    "href": "docs/index.html",
+    "title": "Documentation",
     "section": "",
-    "text": "gabbro\n\nUnlocking the signals in large seismic datasets.\n\n\n\ngabbro is for researchers in seismology focused on large continuous data sets. It focusses on SEGY and RSF files, and is a complementary tool to su, obspy, and Madagascar.\nInterested parties can find the project on GitHub at github.com/gabbro-ca.\nThe section at the top of this page is a synthetic gather: six dipping reflectors convolved with a 26 Hz Ricker wavelet, plotted variable-area. The script that made it lives in assets/make_hero.py."
+    "text": "Coming soon."
   }
 ]
