@@ -11,9 +11,21 @@ question, a bug report, a new tool, a fix to a sentence in the manual.
 
 ## Get help
 
-Ask on the [issue tracker]({{< var repo >}}/issues). Search it first;
-someone may have asked already. For a sibling package, use that
-repository's issues.
+Ask in [Q&A]({{< var repo >}}/discussions/categories/q-a) on the
+Discussions board. Search it first; someone may have asked already.
+[Ideas]({{< var repo >}}/discussions/categories/ideas) is for what
+gabbro could do next, and
+[Show and tell]({{< var repo >}}/discussions/categories/show-and-tell)
+for what you did with it. For a sibling package, use that repository's
+issues.
+
+## Code of conduct
+
+Everyone taking part follows the
+[code of conduct](https://github.com/gabbro-ca/.github/blob/main/CODE_OF_CONDUCT.md),
+the Contributor Covenant 2.1. Report a breach to
+[info@gabbro.ca](mailto:info@gabbro.ca); the maintainers read it in
+confidence.
 
 ## Report a bug
 
