@@ -37,7 +37,7 @@ every output was made. It is a complementary tool to
 
 ::: {.g-col-12 .g-col-md-6 .g-col-lg-4 .gb-card}
 ### Tools that pipe
-68 command-line tools, each a small filter on RSF files. They chain in
+88 command-line tools, each a small filter on RSF files. They chain in
 shell pipes, and each has a manual with examples that are run and
 checked on every change.
 :::
