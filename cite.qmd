@@ -16,7 +16,7 @@ APA or BibTeX.
 
 ```bibtex
 @software{gabbro,
-  author  = {Girard, Aaron J. and Shragge, Jeffrey},
+  author  = {Girard, Aaron J. and Shragge, Jeffrey and Ahmed, Ahmed M.},
   title   = {gabbro},
   version = "{{< var version >}}",
   url     = {https://github.com/gabbro-ca/gabbro},
