@@ -1,5 +1,5 @@
 ---
-pagetitle: "gabbro - open source processing for large seismic datasets"
+pagetitle: "gabbro - open source processing for large continuous seismic datasets"
 toc: false
 anchor-sections: false
 ---

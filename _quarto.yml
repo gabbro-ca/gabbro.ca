@@ -9,7 +9,7 @@ website:
   site-url: https://gabbro.ca
   repo-url: https://github.com/gabbro-ca/gabbro.ca
   repo-actions: [edit, issue]
-  description: "Open source processing for large seismic datasets."
+  description: "Open source processing for large continuous seismic datasets."
   favicon: logo.png
   open-graph: true
   search:
