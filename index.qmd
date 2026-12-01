@@ -10,7 +10,7 @@ anchor-sections: false
 # gabbro
 
 ::: {.tagline}
-Unlocking the signals in large seismic datasets.
+Unlocking the signals in large continuous seismic datasets.
 :::
 
 ::: {.gb-buttons}
