@@ -14,7 +14,7 @@ the repositories of the family are public from today.
 
 ## What is in it
 
-- **88 command-line tools** that read and write RSF files and chain in
+- **90 command-line tools** that read and write RSF files and chain in
   shell pipes, each with a manual whose examples are run on every
   change.
 - **A Python flow engine** that runs the same tools as a graph,

@@ -55,7 +55,7 @@ How gabbro thinks, one idea per page. [The guide]({{< var docs >}}/guide/)
 
 ::: {.g-col-12 .g-col-md-6 .gb-card}
 ### [Tool reference]({{< var docs >}}/tools/)
-All 88 tools, searchable, each with its parameters and examples.
+All 90 tools, searchable, each with its parameters and examples.
 :::
 
 ::: {.g-col-12 .g-col-md-6 .gb-card}
