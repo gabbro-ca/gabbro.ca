@@ -1,7 +1,7 @@
 ---
 title: "gabbro 0.1.0"
 description: "The first public release: the tools, the flow engine, the passive-seismic chain, and the manual."
-date: 2026-12-01
+date: 2026-12-07
 categories: [release]
 draft: true
 ---
