@@ -1,5 +1,5 @@
 ---
-title: "gabbro 1.0.0"
+title: "gabbro 0.1.0"
 description: "The first public release: the tools, the flow engine, the passive-seismic chain, and the manual."
 date: 2026-12-01
 categories: [release]
@@ -9,7 +9,7 @@ draft: true
 <!-- release day: set the date above to the tag's date, delete the
 draft line, and fill the DOI below. -->
 
-gabbro 1.0.0 is out. It is the first public release of the core, and
+gabbro 0.1.0 is out. It is the first public release of the core, and
 the repositories of the family are public from today.
 
 ## What is in it
@@ -43,16 +43,18 @@ python3 -m pip install "gabbro[plot]"
 
 ## What the version promises
 
-From 1.0.0 on, the version number follows
-[the versioning policy](https://docs.gabbro.ca/stable/versioning/): a
-change that breaks something written against a release waits for the
-next major version, and a fix that brings a tool to what its manual
-says is a patch.
+The version number follows
+[the versioning policy](https://docs.gabbro.ca/stable/versioning/).
+This is a 0.x release: until 1.0.0 the public surface may still change
+in a minor release, and the changelog names every such change. A fix
+that brings a tool to what its manual says is a patch. 1.0.0 is planned
+to go with the software paper, and from it on a change that breaks
+something written against a release waits for the next major version.
 
 The release is young. The audit of the tool families is not finished,
 so a tool that no audit has reached may still hold a wrong result;
 the release notes name the defects known and not fixed, and the
-policy's last section says what else a reader of 1.0.0 should know.
+policy's last section says what else a reader of 0.1.0 should know.
 
 ## Cite it
 
