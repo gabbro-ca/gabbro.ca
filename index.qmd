@@ -124,15 +124,6 @@ python3 -m pip install "gabbro[plot]"
 [Install](install.qmd) has every route, the requirements, and the
 release downloads.
 
-## Why it is not Madagascar
-
-It reads and writes the same RSF files, so existing data carry over,
-but it shares no code with Madagascar. It is an independent
-implementation, written from published papers and from the file format
-as observed on real files, under the Apache 2.0 licence and with no
-dependency that would put it under a copyleft one.
-[About](about.qmd) says more.
-
 [The image at the top of this page is a synthetic gather: six dipping
 reflectors convolved with a 26 Hz Ricker wavelet, plotted variable-area.
 The script that made it is
