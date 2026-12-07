@@ -1,0 +1,28 @@
+/*-- scss:defaults --*/
+
+// The dark side of theme.scss: the same section seen on a dark screen,
+// light ink on dark paper, the red and blue lifted so they read.
+$body-bg:          #121416;
+$body-color:       #e4e4e1;
+$link-color:       #7fb0dd;
+$link-hover-color: #e0716a;
+$code-bg:          #1d2125;
+$code-color:       #e0716a;
+$border-color:     rgba(#e4e4e1, 0.14);
+
+/*-- scss:rules --*/
+
+.hero { border-bottom-color: rgba(#e4e4e1, 0.14); }
+// the hero is black wiggles on clear ground; inverted, it reads white on dark
+// with the filled lobes still red.
+.hero img { filter: invert(1) hue-rotate(180deg); }
+h2 { border-top-color: rgba(#e4e4e1, 0.14); }
+.quarto-listing-default .listing-item { border-bottom-color: rgba(#e4e4e1, 0.14); }
+.gb-card { background: #181b1e; border-color: rgba(#e4e4e1, 0.14); border-top-color: #7fb0dd; }
+.gb-card:hover { border-top-color: #e0716a; }
+.gb-card p { color: #b9bcbf; }
+.install { background: #000000; }
+.gb-buttons .btn-dark { background: #e4e4e1; border-color: #e4e4e1; color: #121416; }
+.gb-buttons .btn-outline-dark { color: #e4e4e1; border-color: rgba(#e4e4e1, 0.5); }
+.gb-buttons .btn-outline-dark:hover { background: #e4e4e1; color: #121416; }
+.hero .tagline, .release-line, .eyebrow { color: #9a9ea2; }
