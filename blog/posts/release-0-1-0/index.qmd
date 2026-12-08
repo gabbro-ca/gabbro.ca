@@ -3,11 +3,7 @@ title: "gabbro 0.1.0"
 description: "The first public release: the tools, the flow engine, the passive-seismic chain, and the manual."
 date: 2026-12-07
 categories: [release]
-draft: true
 ---
-
-<!-- release day: set the date above to the tag's date, delete the
-draft line, and fill the DOI below. -->
 
 gabbro 0.1.0 is out. It is the first public release of the core, and
 the repositories of the family are public from today.
@@ -58,5 +54,6 @@ policy's last section says what else a reader of 0.1.0 should know.
 
 ## Cite it
 
-The release is archived on Zenodo, DOI: (on release day).
+The release is archived on Zenodo, DOI:
+[10.5281/zenodo.24960366](https://doi.org/10.5281/zenodo.24960366).
 [Cite](../../../cite.qmd) has the BibTeX.

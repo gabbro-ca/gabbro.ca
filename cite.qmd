@@ -21,13 +21,17 @@ APA or BibTeX.
   version = "{{< var version >}}",
   url     = {https://github.com/gabbro-ca/gabbro},
   license = {Apache-2.0},
+  doi     = {10.5281/zenodo.24960366},
   year    = {2026}
 }
 ```
 
 Every release is archived on [Zenodo](https://zenodo.org) with a DOI of
-its own. The DOI is added here and to the entry above once Zenodo
-mints it for the first release.
+its own. Version 0.1.0 is
+[10.5281/zenodo.24960366](https://doi.org/10.5281/zenodo.24960366), the
+DOI in the entry above. To cite gabbro without naming a version, use
+[10.5281/zenodo.24960365](https://doi.org/10.5281/zenodo.24960365),
+which always resolves to the newest release.
 
 ## The paper
 
