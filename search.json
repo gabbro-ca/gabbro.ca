@@ -1,10 +1,374 @@
 [
   {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "Writing",
+    "objectID": "cite.html",
+    "href": "cite.html",
+    "title": "Cite",
     "section": "",
-    "text": "Preliminary build in progress\n\n\n\nmeta\n\nstatus\n\n\n\n\ngabbro is working on a preliminary build. Get in touch if you would like to collaborate.\n\n\n\n\n\n\nSep 9, 2026\n\n\n\n\n\n\n\nFirst post\n\n\n\nmeta\n\n\n\n\nA template. Copy this folder to start a new one.\n\n\n\n\n\n\nJul 10, 2026\n\n\n\n\n\nNo matching items"
+    "text": "If gabbro helped your work, please cite it. A citation is how a research software project shows that it is used, and how its maintainers keep the time to work on it."
+  },
+  {
+    "objectID": "cite.html#the-software",
+    "href": "cite.html#the-software",
+    "title": "Cite",
+    "section": "The software",
+    "text": "The software\nCite the version you used. The repository’s CITATION.cff carries the metadata, and GitHub’s Cite this repository button turns it into APA or BibTeX.\n@software{gabbro,\n  author  = {Girard, Aaron J. and Shragge, Jeffrey and Ahmed, Ahmed M. and O'Connell, Daniel R. H.},\n  title   = {gabbro},\n  version = \"0.1.0\",\n  url     = {https://github.com/gabbro-ca/gabbro},\n  license = {Apache-2.0},\n  doi     = {10.5281/zenodo.24960366},\n  year    = {2026}\n}\nEvery release is archived on Zenodo with a DOI of its own. Version 0.1.0 is 10.5281/zenodo.24960366, the DOI in the entry above. To cite gabbro without naming a version, use 10.5281/zenodo.24960365, which always resolves to the newest release."
+  },
+  {
+    "objectID": "cite.html#the-paper",
+    "href": "cite.html#the-paper",
+    "title": "Cite",
+    "section": "The paper",
+    "text": "The paper\nA software paper describing gabbro is in preparation for Seismica. It will be the preferred citation once published, and this page will carry it."
+  },
+  {
+    "objectID": "cite.html#reproducing-a-result",
+    "href": "cite.html#reproducing-a-result",
+    "title": "Cite",
+    "section": "Reproducing a result",
+    "text": "Reproducing a result\nA citation says which software; gb repro says which result. Every gabbro output carries a provenance sidecar naming the tools, their versions and their parameters. Publishing the flow with the paper, and the version above, lets a reader rerun it and check it. Tutorial 5 shows how."
+  },
+  {
+    "objectID": "blog/posts/2026-09-09-preliminary-build/index.html",
+    "href": "blog/posts/2026-09-09-preliminary-build/index.html",
+    "title": "Preliminary build in progress",
+    "section": "",
+    "text": "gabbro is currently working on a preliminary build and more work is being done.\nIf you would like to be a collaborator, contact us by emailing info@gabbro.ca and/or “Following” the project on GitHub at github.com/gabbro-ca."
+  },
+  {
+    "objectID": "blog/posts/release-0-1-0/index.html",
+    "href": "blog/posts/release-0-1-0/index.html",
+    "title": "gabbro 0.1.0",
+    "section": "",
+    "text": "gabbro 0.1.0 is out. It is the first public release of the core, and the repositories of the family are public from today."
+  },
+  {
+    "objectID": "blog/posts/release-0-1-0/index.html#what-is-in-it",
+    "href": "blog/posts/release-0-1-0/index.html#what-is-in-it",
+    "title": "gabbro 0.1.0",
+    "section": "What is in it",
+    "text": "What is in it\n\n90 command-line tools that read and write RSF files and chain in shell pipes, each with a manual whose examples are run on every change.\nA Python flow engine that runs the same tools as a graph, rebuilds only what changed, and says why with gb why.\nLocal and SLURM executors: the same flow on a laptop or a cluster, without a change.\nProvenance: a sidecar on every output, gb lineage and gb repro.\nThe passive-seismic chain: QC, dispersion imaging and picking, beam steering and straight-ray tomography, with the GPU correlator, H/V, ellipticity and array beams in gabbro-passive.\nFormats: RSF compatible with Madagascar, SEG-Y and SU both ways, and a chunked Zarr store."
+  },
+  {
+    "objectID": "blog/posts/release-0-1-0/index.html#get-it",
+    "href": "blog/posts/release-0-1-0/index.html#get-it",
+    "title": "gabbro 0.1.0",
+    "section": "Get it",
+    "text": "Get it\ngit clone https://github.com/gabbro-ca/gabbro.git\ncd gabbro && make\npython3 -m pip install \"gabbro[plot]\"\nInstall has every route, and the manual starts with Getting started."
+  },
+  {
+    "objectID": "blog/posts/release-0-1-0/index.html#what-the-version-promises",
+    "href": "blog/posts/release-0-1-0/index.html#what-the-version-promises",
+    "title": "gabbro 0.1.0",
+    "section": "What the version promises",
+    "text": "What the version promises\nThe version number follows the versioning policy. This is a 0.x release: until 1.0.0 the public surface may still change in a minor release, and the changelog names every such change. A fix that brings a tool to what its manual says is a patch. 1.0.0 is planned to go with the software paper, and from it on a change that breaks something written against a release waits for the next major version.\nThe release is young. The audit of the tool families is not finished, so a tool that no audit has reached may still hold a wrong result; the release notes name the defects known and not fixed, and the policy’s last section says what else a reader of 0.1.0 should know."
+  },
+  {
+    "objectID": "blog/posts/release-0-1-0/index.html#cite-it",
+    "href": "blog/posts/release-0-1-0/index.html#cite-it",
+    "title": "gabbro 0.1.0",
+    "section": "Cite it",
+    "text": "Cite it\nThe release is archived on Zenodo, DOI: 10.5281/zenodo.24960366. Cite has the BibTeX."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "gabbro",
+    "section": "",
+    "text": "Unlocking the signals in large continuous seismic datasets.\n\n\nInstall Get started GitHub\n\nVersion 0.1.0. Apache-2.0. Linux and macOS.\ngabbro is for researchers in seismology who work with large continuous data sets. It processes large multidimensional arrays, seismic data first. Small command-line tools read and write RSF files and chain in shell pipes. A Python flow engine runs the same tools as a graph, on a laptop or a SLURM cluster, rebuilds only what changed, and records how every output was made. It is a complementary tool to su, ObsPy and Madagascar."
+  },
+  {
+    "objectID": "index.html#what-it-does",
+    "href": "index.html#what-it-does",
+    "title": "gabbro",
+    "section": "What it does",
+    "text": "What it does\n\n\nTools that pipe\n90 command-line tools, each a small filter on RSF files. They chain in shell pipes, and each has a manual with examples that are run and checked on every change.\n\n\nFlows in plain Python\nA flow.py describes the processing as a graph. Whether an output is rebuilt is decided by the content of everything it was made from, not by file times, and gb why says what caused a rebuild.\n\n\nLaptop to cluster\nThe same flow runs locally or on SLURM without a change: job arrays with a throttle, dependencies wired for you, and a resume that picks up where a run stopped.\n\n\nProvenance you can check\nEvery output carries a sidecar that says how it was made. gb lineage walks a file’s ancestry, and gb repro reruns a result and holds it to its record.\n\n\nPassive seismic\nThe ambient-noise chain is built in: QC, dispersion imaging and picking, beam steering and tomography. The GPU correlator, H/V and array beams live in gabbro-passive.\n\n\nYour files carry over\nRSF files from Madagascar read and write unchanged. SEG-Y and SU convert in both byte orders with every header kept, and a chunked Zarr store holds cubes too large for one file."
+  },
+  {
+    "objectID": "index.html#show-me-code",
+    "href": "index.html#show-me-code",
+    "title": "gabbro",
+    "section": "Show me code",
+    "text": "Show me code\nA pipeline, checkable by hand:\ngbspike n1=1000 n2=100 k1=500 mag=2 | gbwindow f1=300 n1=400 j2=2 | \\\n    gbsmooth rect1=3 | gbattr\nThe same pipeline as a flow, in a flow.py:\ndef build(f):\n    wind = f.run('wind.rsf',\n                 pipeline=[('spike',  dict(n1=1000, n2=100, k1=500, mag=2)),\n                           ('window', dict(f1=300, n1=400, j2=2))])\n    f.run('sm.rsf', inputs=[wind], pipeline=[('smooth', dict(rect1=3))])\ngb plan --tree     # what would run, and why\ngb run             # bring every output up to date\ngb why sm.rsf      # the causal chain when something rebuilds"
+  },
+  {
+    "objectID": "index.html#install",
+    "href": "index.html#install",
+    "title": "gabbro",
+    "section": "Install",
+    "text": "Install\nThe tools build from source with a C99 compiler and make, nothing else:\ngit clone https://github.com/gabbro-ca/gabbro.git\ncd gabbro && make\nexport PATH=\"$PWD/build-make:$PATH\"\nThe Python package alone, to read, write and plot RSF data:\npython3 -m pip install \"gabbro[plot]\"\nInstall has every route, the requirements, and the release downloads.\nThe image at the top of this page is a synthetic gather: six dipping reflectors convolved with a 26 Hz Ricker wavelet, plotted variable-area. The script that made it is make_hero.py."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "gabbro is a framework for processing large multidimensional arrays, seismic data first, and in particular large continuous data sets: ambient noise, passive arrays, nodal and fiber deployments. Small command-line tools read and write RSF files and chain in shell pipes; a Python flow engine runs the same tools as a graph, on a laptop or a SLURM cluster, rebuilds only what changed, and records how every output was made."
+  },
+  {
+    "objectID": "about.html#what-it-is",
+    "href": "about.html#what-it-is",
+    "title": "About",
+    "section": "",
+    "text": "gabbro is a framework for processing large multidimensional arrays, seismic data first, and in particular large continuous data sets: ambient noise, passive arrays, nodal and fiber deployments. Small command-line tools read and write RSF files and chain in shell pipes; a Python flow engine runs the same tools as a graph, on a laptop or a SLURM cluster, rebuilds only what changed, and records how every output was made."
+  },
+  {
+    "objectID": "about.html#why-it-exists",
+    "href": "about.html#why-it-exists",
+    "title": "About",
+    "section": "Why it exists",
+    "text": "Why it exists\nReproducible processing was proven by Madagascar: a processing history that can be rerun, checked and shared. gabbro keeps that idea and its file format, and changes three things:\n\nThe licence. gabbro is Apache-2.0, with no dependency that would put it under a copyleft licence, so it can be built into any project, academic or commercial.\nThe flows. A flow is plain Python, not SCons, and whether an output is rebuilt is decided by the content of everything it was made from, not by file times.\nThe scale. The same flow runs on a laptop or a SLURM cluster without a change, and the data stay on scratch where a cluster wants them."
+  },
+  {
+    "objectID": "about.html#a-clean-room",
+    "href": "about.html#a-clean-room",
+    "title": "About",
+    "section": "A clean room",
+    "text": "A clean room\ngabbro shares no code with Madagascar. It is an independent implementation, written from published papers and from the RSF format as observed on real files. Its contributors work under written clean-room rules (CLEANROOM.md), and every source file records where it came from."
+  },
+  {
+    "objectID": "about.html#how-it-fits-with-other-tools",
+    "href": "about.html#how-it-fits-with-other-tools",
+    "title": "About",
+    "section": "How it fits with other tools",
+    "text": "How it fits with other tools\n\n\n\n\nhow gabbro relates\n\n\n\n\nMadagascar\nSame RSF files, read and written unchanged, so data move both ways. No shared code. Coming from Madagascar maps an SConstruct onto a flow.py.\n\n\nSeismic Unix\nSU and SEG-Y files convert to RSF and back, in both byte orders, with every header kept.\n\n\nObsPy\nComplementary. ObsPy is the place to fetch and handle waveforms from data centres; gabbro is for processing large arrays once they are on disk.\n\n\nDASCore\nDASCore reads and writes gabbro’s RSF, time and coordinate keys included, from the published specification. Neither package imports the other."
+  },
+  {
+    "objectID": "about.html#people",
+    "href": "about.html#people",
+    "title": "About",
+    "section": "People",
+    "text": "People\ngabbro is maintained by Aaron Girard and Jeffrey Shragge at the Center for Wave Phenomena, Colorado School of Mines. Community has how decisions are made and how to take part."
+  },
+  {
+    "objectID": "about.html#licence",
+    "href": "about.html#licence",
+    "title": "About",
+    "section": "Licence",
+    "text": "Licence\nCode: Apache-2.0. Documentation: CC-BY-4.0. The repositories follow the REUSE specification, so every file states its own licence."
+  },
+  {
+    "objectID": "install.html",
+    "href": "install.html",
+    "title": "Install",
+    "section": "",
+    "text": "gabbro comes in two parts. The tools (gb and the 68 gb* programs) are C and build from source. The Python package (gabbro: the RSF, SEG-Y and SU readers and writers, the flow engine, and plotting) installs with pip. Most users want both; a notebook user who only reads and plots data needs only the package."
+  },
+  {
+    "objectID": "install.html#what-it-needs",
+    "href": "install.html#what-it-needs",
+    "title": "Install",
+    "section": "What it needs",
+    "text": "What it needs\n\n\n\nfor\nneeds\n\n\n\n\nthe tools and gb\na C99 compiler and make\n\n\nflows and the Python package\nPython 3.11 or newer, and NumPy\n\n\nfigures\nmatplotlib (the plot extra)\n\n\nthe chunked store\nzarr 3 (the zarr extra)\n\n\nthe GPU backends of gabbro-passive\nthe CUDA toolkit, and g++ beside nvcc\n\n\n\nEvery change is tested on Ubuntu, Rocky Linux 9, RHEL 8 and macOS."
+  },
+  {
+    "objectID": "install.html#from-source-the-tools-and-the-package",
+    "href": "install.html#from-source-the-tools-and-the-package",
+    "title": "Install",
+    "section": "From source: the tools and the package",
+    "text": "From source: the tools and the package\ngit clone https://github.com/gabbro-ca/gabbro.git\ncd gabbro\nmake                              # everything lands in build-make/\nexport PATH=\"$PWD/build-make:$PATH\"\ngb list | head                    # the tools, one per line\nThere is one binary, gb; gbwindow and the rest are links to it. CMake works too (cmake -B build && cmake --build build).\nThe Python package, from the same checkout, in a virtual environment of its own:\npython3 -m venv .venv && . .venv/bin/activate\npython3 -m pip install --upgrade pip\npython3 -m pip install -e \".[plot]\"\nTo install the tools for every shell:\nmake install PREFIX=$HOME/.local\nThis places gb and its links in $PREFIX/bin, with the Python package where gb finds it on its own, the bash completion, and the C headers and library for a program of your own. PATH is then the whole environment."
+  },
+  {
+    "objectID": "install.html#from-pypi-the-python-package",
+    "href": "install.html#from-pypi-the-python-package",
+    "title": "Install",
+    "section": "From PyPI: the Python package",
+    "text": "From PyPI: the Python package\npython3 -m pip install gabbro              # numpy only\npython3 -m pip install \"gabbro[plot]\"      # with matplotlib\npython3 -m pip install \"gabbro[zarr]\"      # the chunked store\nThe wheel is pure Python, one file for every platform. It carries no command-line tools; build those from source as above."
+  },
+  {
+    "objectID": "install.html#conda-forge",
+    "href": "install.html#conda-forge",
+    "title": "Install",
+    "section": "conda-forge",
+    "text": "conda-forge\nThe package goes to conda-forge after its first PyPI release. This section will carry the conda install command once it is live; until then, use pip inside a conda environment."
+  },
+  {
+    "objectID": "install.html#set-up-once-where-the-binaries-go",
+    "href": "install.html#set-up-once-where-the-binaries-go",
+    "title": "Install",
+    "section": "Set up once: where the binaries go",
+    "text": "Set up once: where the binaries go\ngabbro keeps the large binaries apart from their headers. Set this once, to a directory of your own on scratch that holds nothing else:\nexport GB_DATAPATH=/scratch/$USER/gabbro\n# a laptop has no /scratch: export GB_DATAPATH=$HOME/gabbro-data instead\nWork happens in your home or a project directory, never in scratch. Getting started says why, and what to do when a binary goes missing."
+  },
+  {
+    "objectID": "install.html#check-the-install",
+    "href": "install.html#check-the-install",
+    "title": "Install",
+    "section": "Check the install",
+    "text": "Check the install\ngb --version\nmake test WERROR=1        # in the checkout: the smoke suite and the C suites\nTutorial 1 is the next ten minutes."
+  },
+  {
+    "objectID": "install.html#release-downloads",
+    "href": "install.html#release-downloads",
+    "title": "Install",
+    "section": "Release downloads",
+    "text": "Release downloads\nEach release on GitHub carries the wheel, the source distribution, a software bill of materials, and their SHA-256 sums. Zenodo archives every release with a DOI; Cite has it.\n\n\n\nlatest release\n0.1.0\n\n\nrelease notes\nGitHub releases\n\n\nPyPI\npypi.org/project/gabbro\n\n\nversion policy\nVersioning\n\n\n\nThe manual is published for each release (stable) and for the main branch (latest)."
+  },
+  {
+    "objectID": "install.html#the-sibling-packages",
+    "href": "install.html#the-sibling-packages",
+    "title": "Install",
+    "section": "The sibling packages",
+    "text": "The sibling packages\ngabbro-passive, the GPU tools, builds from its own checkout against the core at a pinned tag; its README has the steps. The other siblings are not yet released. Packages has the family."
+  },
+  {
+    "objectID": "packages.html",
+    "href": "packages.html",
+    "title": "Packages",
+    "section": "",
+    "text": "gabbro is a family of repositories under github.com/gabbro-ca. The core holds the file formats, the tools, the flow engine and the passive-seismic chain; each sibling builds on the core at a pinned version and adds what the core should not carry."
+  },
+  {
+    "objectID": "packages.html#gabbro",
+    "href": "packages.html#gabbro",
+    "title": "Packages",
+    "section": "gabbro",
+    "text": "gabbro\nThe core. Released, version 0.1.0. Repository · Manual · PyPI\nThe RSF, SEG-Y and SU readers and writers in C and in Python, 68 command-line tools, the Python flow engine with its local and SLURM executors, provenance and gb repro, plotting, and the CPU passive-seismic chain: QC, dispersion imaging and picking, beam steering, and straight-ray tomography."
+  },
+  {
+    "objectID": "packages.html#gabbro-passive",
+    "href": "packages.html#gabbro-passive",
+    "title": "Packages",
+    "section": "gabbro-passive",
+    "text": "gabbro-passive\nThe GPU tools of the passive-seismic suite. Built from source. Repository\nFour tools, each with a CPU backend as the reference for its GPU one:\n\nxcorr, the ambient-noise correlator, stacked over windows, with rotation, per-window normalization and a lag axis (CPU and multi-GPU CUDA);\nhvsr, the multitaper H/V spectral ratio per receiver (CPU and CUDA);\nellipticity, Rayleigh-wave H/V from the correlator’s rotated blocks (CPU);\narraybeam, plane-wave and point-source beams, Bartlett and Capon, over the whole array or subarrays (CPU and CUDA).\n\nA CPU/GPU agreement gate runs on every change wherever a card exists."
+  },
+  {
+    "objectID": "packages.html#gabbro-inversion",
+    "href": "packages.html#gabbro-inversion",
+    "title": "Packages",
+    "section": "gabbro-inversion",
+    "text": "gabbro-inversion\nInversion of the passive suite’s products. In design. Repository\nBayesian and deterministic inversion of dispersion and H/V measurements. The first planned tool is TDBayes, a trans-dimensional Bayesian inversion of surface-wave dispersion and H/V."
+  },
+  {
+    "objectID": "packages.html#wave-image",
+    "href": "packages.html#wave-image",
+    "title": "Packages",
+    "section": "gabbro-wave and gabbro-image",
+    "text": "gabbro-wave and gabbro-image\nWave modelling and imaging. Started, nothing built yet. gabbro-wave · gabbro-image\nFinite-difference wave modelling, acoustic and then elastic, on CPU and GPU; reverse-time migration on top of it."
+  },
+  {
+    "objectID": "packages.html#a-note-on-pypi",
+    "href": "packages.html#a-note-on-pypi",
+    "title": "Packages",
+    "section": "A note on PyPI",
+    "text": "A note on PyPI\nOnly gabbro is a released package on PyPI. The names gabbro-plot, gabbro-passive, gabbro-inversion, gabbro-wave, gabbro-image, gabbro-fwi and tdbayes are held there at version 0.0.0 so that nobody else can take them; they install nothing useful. Install the siblings from their repositories until each has a release of its own."
+  },
+  {
+    "objectID": "community.html",
+    "href": "community.html",
+    "title": "Community",
+    "section": "",
+    "text": "gabbro is developed in the open at github.com/gabbro-ca. Everyone is welcome: a question, a bug report, a new tool, a fix to a sentence in the manual."
+  },
+  {
+    "objectID": "community.html#get-help",
+    "href": "community.html#get-help",
+    "title": "Community",
+    "section": "Get help",
+    "text": "Get help\nAsk in Q&A on the Discussions board. Search it first; someone may have asked already. Ideas is for what gabbro could do next, and Show and tell for what you did with it. For a sibling package, use that repository’s issues."
+  },
+  {
+    "objectID": "community.html#code-of-conduct",
+    "href": "community.html#code-of-conduct",
+    "title": "Community",
+    "section": "Code of conduct",
+    "text": "Code of conduct\nEveryone taking part follows the code of conduct, the Contributor Covenant 2.1. Report a breach to info@gabbro.ca; the maintainers read it in confidence."
+  },
+  {
+    "objectID": "community.html#report-a-bug",
+    "href": "community.html#report-a-bug",
+    "title": "Community",
+    "section": "Report a bug",
+    "text": "Report a bug\nOpen an issue with the bug-report template: what you ran, what you expected, what happened, and the version (gb --version). A small file or flow that shows the problem is worth more than any description."
+  },
+  {
+    "objectID": "community.html#report-a-vulnerability",
+    "href": "community.html#report-a-vulnerability",
+    "title": "Community",
+    "section": "Report a vulnerability",
+    "text": "Report a vulnerability\nReport it privately, through GitHub’s private vulnerability reporting: the repository’s Security tab, then Report a vulnerability. Please do not open a public issue for it. The maintainers acknowledge a report within 7 days. The security policy says what counts."
+  },
+  {
+    "objectID": "community.html#contribute",
+    "href": "community.html#contribute",
+    "title": "Community",
+    "section": "Contribute",
+    "text": "Contribute\nContributions come as pull requests on GitHub. CONTRIBUTING.md is the full guide; the short version:\n\nSign off every commit (git commit -s), the Developer Certificate of Origin. There is no Contributor License Agreement.\nRead CLEANROOM.md before you write code. It is short and it is binding: gabbro is a clean-room implementation, so code written from Madagascar source cannot come in.\nAdding a tool is Tutorial 4, start to finish.\nA question or a half-finished idea is welcome too: open it as a draft pull request and say so.\n\nCode is Apache-2.0 and documentation CC-BY-4.0, and contributions come in under the same licences."
+  },
+  {
+    "objectID": "community.html#governance",
+    "href": "community.html#governance",
+    "title": "Community",
+    "section": "Governance",
+    "text": "Governance\ngabbro is run by its maintainers:\n\nAaron Girard (aaronjgirard)\nJeffrey Shragge, Colorado School of Mines (jshragge)\n\nA maintainer merges a pull request once its checks are green and every commit is signed off. Decisions about what the project is (the licences, a file format, the public interface) are recorded as architecture decision records in the repository. GOVERNANCE.md has the details, including how the model changes as the community grows."
+  },
+  {
+    "objectID": "community.html#the-name-and-the-artwork",
+    "href": "community.html#the-name-and-the-artwork",
+    "title": "Community",
+    "section": "The name and the artwork",
+    "text": "The name and the artwork\nUse the name to refer to the project, in papers, talks and teaching, without asking. A modified version you distribute needs a name of its own. TRADEMARK.md has the details."
+  },
+  {
+    "objectID": "community.html#contact",
+    "href": "community.html#contact",
+    "title": "Community",
+    "section": "Contact",
+    "text": "Contact\ninfo@gabbro.ca"
+  },
+  {
+    "objectID": "docs/index.html",
+    "href": "docs/index.html",
+    "title": "Documentation",
+    "section": "",
+    "text": "The manual lives at docs.gabbro.ca, one version per release. Every command it shows is run and its output checked on each change, so what it prints is what you will see."
+  },
+  {
+    "objectID": "docs/index.html#start-here",
+    "href": "docs/index.html#start-here",
+    "title": "Documentation",
+    "section": "Start here",
+    "text": "Start here\n\n\nInstall\nThe tools from source, the Python package from PyPI, and the release downloads.\n\n\nGetting started\nA built checkout, the environment, a first pipeline, and where the binaries go."
+  },
+  {
+    "objectID": "docs/index.html#tutorials",
+    "href": "docs/index.html#tutorials",
+    "title": "Documentation",
+    "section": "Tutorials",
+    "text": "Tutorials\nFive tutorials, meant to be followed in order, each a sequence of commands to run and outputs to expect. All tutorials\n\n\n\ntutorial\nwhat we do\ntime\n\n\n\n\n1. Read an RSF file in Python and plot it\nmake a shot gather with the tools, read it with gabbro.io.rsf, index it, plot it\n10 min\n\n\n2. Run your first flow\nwrite flow.py, then gb plan, gb run, a changed parameter and gb why\n15 min\n\n\n3. The same flow on SLURM\nthe flow unchanged under --executor slurm, an array with a throttle, a resume\n20 min\n\n\n4. Write your first tool\ntool.toml, the C source, codegen, the build, the examples, a NumPy reference\n30 min\n\n\n5. Make a result reproducible\nread a sidecar, walk a file’s ancestry with gb lineage, prove it with gb repro\n20 min"
+  },
+  {
+    "objectID": "docs/index.html#user-guide",
+    "href": "docs/index.html#user-guide",
+    "title": "Documentation",
+    "section": "User guide",
+    "text": "User guide\nHow gabbro thinks, one idea per page. The guide\n\nThe data model: the header and the binary, element types, packed and split layouts, history lines, the provenance sidecar.\nAxis ordering: axis 1 fastest, seen from the header, from C and from NumPy.\nThe rebuild model and gb why: when a task runs, and what gb why says for each kind of change.\nResources and executors: the local budget, SLURM submit-and-exit and arrays, gb status, gb cancel.\nProvenance and gb repro: what the sidecar records, gb lineage, and what gb repro can and cannot prove."
+  },
+  {
+    "objectID": "docs/index.html#reference",
+    "href": "docs/index.html#reference",
+    "title": "Documentation",
+    "section": "Reference",
+    "text": "Reference\n\n\nTool reference\nAll 90 tools, searchable, each with its parameters and examples.\n\n\nExamples gallery\nReproducible flows on synthetic data of known answer, with their figures.\n\n\nPython API\ngabbro.io, gabbro.flow and gabbro.plot.\n\n\nC API\nlibgb, for a tool or a program of your own."
+  },
+  {
+    "objectID": "docs/index.html#file-formats",
+    "href": "docs/index.html#file-formats",
+    "title": "Documentation",
+    "section": "File formats",
+    "text": "File formats\n\nRSF v1: the header and binary format, as gabbro reads and writes it.\nSEG-Y: the header convention for conversion both ways.\nChunkStore v1: the hypercube on Zarr v3.\nThe tool schema and the provenance sidecar."
+  },
+  {
+    "objectID": "docs/index.html#coming-from-madagascar",
+    "href": "docs/index.html#coming-from-madagascar",
+    "title": "Documentation",
+    "section": "Coming from Madagascar",
+    "text": "Coming from Madagascar\n\nComing from Madagascar: an SConstruct as a flow.py, side by side.\nWhere the tools differ: each tool against its Madagascar counterpart."
+  },
+  {
+    "objectID": "docs/index.html#contributing",
+    "href": "docs/index.html#contributing",
+    "title": "Documentation",
+    "section": "Contributing",
+    "text": "Contributing\n\nContributing: the sign-off, the PR checklist, adding a tool.\nThe clean room: the rules that keep the code permissively licensed.\nVersioning: what a version number promises."
   },
   {
     "objectID": "blog/posts/2026-07-10-first-post/index.html",
@@ -14,31 +378,10 @@
     "text": "Each post is its own folder, so images and data can sit next to the .qmd that uses them. Copy blog/posts/2026-07-10-first-post/ and edit.\nMath renders without doing anything: \\(\\nabla \\cdot \\mathbf{E} = \\rho / \\varepsilon_0\\).\nCode cells execute at render time and the results get cached in _freeze/, so CI never needs your environment:\n\nimport numpy as np\nnp.linspace(0, 1, 5)\n\nDelete the eval: false once you’ve committed _freeze/."
   },
   {
-    "objectID": "docs/index.html",
-    "href": "docs/index.html",
-    "title": "Documentation",
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "News",
     "section": "",
-    "text": "Coming soon."
-  },
-  {
-    "objectID": "contribute.html",
-    "href": "contribute.html",
-    "title": "Contribute",
-    "section": "",
-    "text": "gabbro is Apache-2.0 and developed in the open at github.com/gabbro-ca.\nMail security@gabbro.ca rather than opening a public issue.\nMail info@gabbro.ca for more information."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "gabbro",
-    "section": "",
-    "text": "gabbro\n\nUnlocking the signals in large continuous seismic datasets.\n\n\n\ngabbro is for researchers in seismology focused on large continuous data sets. It focusses on SEGY and RSF files, and is a complementary tool to su, obspy, and Madagascar.\nInterested parties can find the project on GitHub at github.com/gabbro-ca.\nThe section at the top of this page is a synthetic gather: six dipping reflectors convolved with a 26 Hz Ricker wavelet, plotted variable-area. The script that made it lives in assets/make_hero.py."
-  },
-  {
-    "objectID": "blog/posts/2026-09-09-preliminary-build/index.html",
-    "href": "blog/posts/2026-09-09-preliminary-build/index.html",
-    "title": "Preliminary build in progress",
-    "section": "",
-    "text": "gabbro is currently working on a preliminary build and more work is being done.\nIf you would like to be a collaborator, contact us by emailing info@gabbro.ca and/or “Following” the project on GitHub at github.com/gabbro-ca."
+    "text": "gabbro 0.1.0\n\n\n\nrelease\n\n\n\n\nThe first public release: the tools, the flow engine, the passive-seismic chain, and the manual.\n\n\n\n\n\n\nDec 7, 2026\n\n\n\n\n\n\n\nPreliminary build in progress\n\n\n\nmeta\n\nstatus\n\n\n\n\ngabbro is working on a preliminary build. Get in touch if you would like to collaborate.\n\n\n\n\n\n\nSep 9, 2026\n\n\n\n\n\n\n\nFirst post\n\n\n\nmeta\n\n\n\n\nA template. Copy this folder to start a new one.\n\n\n\n\n\n\nJul 10, 2026\n\n\n\n\n\nNo matching items"
   }
 ]
