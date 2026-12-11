@@ -41,7 +41,7 @@ website:
         aria-label: GitHub
   page-footer:
     left: "Code [Apache-2.0](https://github.com/gabbro-ca/gabbro/blob/main/LICENSE), docs [CC-BY-4.0](https://github.com/gabbro-ca/gabbro/blob/main/LICENSE-docs)"
-    center: "[GitHub](https://github.com/gabbro-ca) · [Security](https://github.com/gabbro-ca/gabbro/security/policy) · [info@gabbro.ca](mailto:info@gabbro.ca)"
+    center: "[GitHub](https://github.com/gabbro-ca) · [Security](https://github.com/gabbro-ca/gabbro/security/policy) · [AI code assistance](https://github.com/gabbro-ca/gabbro#ai-code-assistance) · [info@gabbro.ca](mailto:info@gabbro.ca)"
     right: "Built with [Quarto](https://quarto.org)"
 
 format:
